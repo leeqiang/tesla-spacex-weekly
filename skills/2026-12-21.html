@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Skill 周推荐 · 2026年12月21日（12月14日晚间–20日）</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../">Tesla &amp; SpaceX 周报</a><nav class="site-nav"><a href="../">周报</a><a href="../essays/">长文精读</a><a href="./">Skill 周推荐</a><a href="../fde/">FDE 专栏</a></nav><a class="back" href="./">← 全部 Skill 周推荐</a>
+</div></header>
+<main class="wrap">
+<article class="report essay"><p class="date"><time datetime="2026-12-21">2026年12月21日</time></p><h1>Skill 周推荐 · 2026年12月21日（12月14日晚间–20日）</h1>
+<aside class="callout"><p><strong>说明</strong>：汇集本周「X 创意想法每日汇总」里「值得试的 AI Skill」条目，便于收藏与安装。安装命令以各仓库当前 README 或官方文档为准（本期内逐条核对）；链接指向官方仓库或介绍页。带「🏷️ 向未来」标签的条目适合招生物料、课件、落地页、宣传片等 K-12 AI 教培场景。</p></aside>
+<p>本期覆盖 12 月 14 日晚间–20 日：有汇总记录的是 12/14、12/15、12/16、12/17、12/18、12/19、12/20，共 7 晚。本窗口无缺失夜晚。12/14、12/16、12/17、12/19 汇总未列出值得推荐的新 Skill / MCP（不是「记录缺失」）；12/15、12/18 的「值得试的 AI Skill」栏各列了 1 条，即下面两条；12/20 没有「值得试的 AI Skill」栏，主条目第 7 条提到 Sip 强化了 MCP 和 CLI，本期核对后不单列（见下文）。已跳过本周只是产品、模型、文章或观点的条目（黄鹭的「一句提示词做品牌广告级动效」、Devin Outcomes、Arrow 2.5、Freefall / Skydive、Cutroom、Gemini Helium 等），以及 12/14 提到、上期已经写过的 Open Artifacts 按屏拆分。</p>
+<section class="sec-other"><h2>1. 向阳乔木：让 AI 自己找体验和性能问题并动手修（提示词 / 规则模板，非独立安装包）</h2>
+<ul><li><strong>用途</strong>：向阳乔木 12/15 分享的一套提示词。他在帖子里说，自己最近在关注开源产品的性能和体验问题，想让 AI 自己找问题并修复，「跟 AI 聊了 20 轮」得到这套提示词，「用了不错」。提示词让 AI 同时以「这款产品的首席工程师」和「最挑剔的用户」的身份工作，要点包括：</li><li>从用户想完成的任务出发，沿完整路径检查（第一次打开、每天高频使用、长期使用之后），盯住最慢、最糟、出错的那一刻，而不是平均值；</li><li>动手前先写下核心事项的标准，连同实测基线交给你确认，确认后再改；</li><li>每个改动都当作可以被证伪的假设，「先量，后改，再量」，证明不了变好就不做，证明了就留下回归检查；</li><li>删除优先于优化，追到根因；冲突时按「数据安全，稳定，速度，易用，精致」的顺序取舍，拿不准就选可回退的方案；</li><li>不换设计风格和信息架构，不重写，不加新功能；涉及产品方向、数据格式、对外接口的取舍，先给方案等你决定；</li><li>结论如实标注为已验证、推测或未验证，最后汇报产品的真实水平和最大短板、改了什么及前后证据、需要你决定的事、没解决或没把握的地方。</li></ul>
+<p>同一时间他又回复了一条<strong>更结构化的「理性版本」</strong>：按「角色 / 产品 / 目标 / 六条原则 / 边界 / 纪律 / 收尾 / 产出」分节，并多了几条纪律，例如维护进度文件（标准、基线、改动、待办、决策），上下文丢失时以它为准；小步改动，每个改动可单独回退；分批推进，每批结束同步进度。产出清单也更细，多了「值得继续但本轮没做的事」。两条都是提示词全文直接贴在帖子里，<strong>没有链接到 GitHub 仓库或 Gist</strong>，所以没有版本号、许可证或安装包。</p>
+<ul><li><strong>安装 / 使用</strong>：<strong>没有安装命令</strong>，这是提示词 / 规则模板，不是独立安装包。12/15 汇总给出的用法是：把提示词存进 Cursor 规则，或放进项目的 `AGENTS.md`，填上产品的一句话说明后让它执行。建议直接打开原帖复制全文，不要凭转述重写；执行时先看它给出的标准和基线，确认后再让它动手改。</li><li><strong>出处</strong>：<a href="https://x.com/vista8/status/2132831658042888510" target="_blank" rel="noopener noreferrer">向阳乔木原帖（第一版）</a> · <a href="https://x.com/vista8/status/2132831995332022368" target="_blank" rel="noopener noreferrer">理性版本（回复）</a></li><li><strong>场景备注</strong>：适合检查内部工具或产品的体验和性能；「用了不错」是作者本人的体验（观点），本期未实测。它会让 AI 直接改代码，建议在分支上运行，并保留人工审核。</li></ul>
+</section>
+<section class="sec-other"><h2>2. learn-writing-taste（从你的修改里整理写作偏好，经你确认后写入偏好文件）</h2>
+<ul><li><strong>🏷️ 向未来</strong>：招生文案、课程介绍和讲解旁白如果每次都被改成同一种写法，可以用它把这些反复出现的修改整理成偏好规则，之后起草时沿用（一句话理由：SKILL.md 写明面向文章和旁白的修改，正好对应文案和讲解稿）。</li><li><strong>用途</strong>：verysmallwoods（VerySmallWoods）12/17 在引用宝玉一条讨论（长会话里积累的经验怎么带到新会话）时介绍的做法：定期回看一段时间内的多个会话，把反复纠正过的写法、提过的要求整理成一份写作偏好文件，先由本人审核，确认过的才写入；新会话开始前，Agent 先读这份文件。他特别强调在 `AGENTS.md` 里直接引用这份偏好文件，并说按他的使用经验，这比整理成 Skill 再靠模型自己加载效果更好（观点）。他把这套做法写成了 Skill <strong>learn-writing-taste</strong>，放在 `sugarforever/boring-video-studio` 仓库里。宝玉随后回复：「不一定要 Skill，沉淀成文档也是一样的」。</li><li><strong>它到底是什么</strong>：仓库 README 把 learn-writing-taste 列为 Boring Video 视频流水线里的<strong>可选 Skill</strong>，一句话说明是「Save writing preferences from your corrections after you approve them」。按 SKILL.md：</li><li>它把你对<strong>文章和旁白</strong>的修改整理成可复用的写作规则，输出是一份项目写作偏好文件（默认项目根目录的 `WRITING-TASTE.md`）和 `AGENTS.md` 里的一行引用；原来的文章、稿件和审阅文件不动。SKILL.md 写明改编自 <a href="https://github.com/emilkowalski/skills/tree/main/skills/learn-taste" target="_blank" rel="noopener noreferrer">Emil Kowalski 的 learn-taste</a>。</li><li>流程是：收集证据（你明确提出的纠正、能确认是你做的修改、反复提醒、否决等）→ 分成可复用、仅限本篇、已被覆盖、与现有规则冲突、无法判断五类 → 提出修改方案并<strong>停下来等你批准</strong> → 只写入你批准的条目，并在 `AGENTS.md` 加一句引用，例如「Before drafting, revising, or reviewing articles or narration, read `WRITING-TASTE.md` …」。另有 `/learn-writing-taste prune`，用来提议合并重复规则、修正范围、处理冲突、删除过时规则，同样要你批准。</li><li>SKILL.md 开头有 `disable-model-invocation: true`，也就是设计成由你主动调用，而不是让模型自己加载。</li><li><strong>和作者帖子的差别</strong>：SKILL.md 写的是读取当前会话，以及你点名、且能访问记录的更早会话；作者帖子里说的「定期回看一段时间内的多个会话」更像他自己的习惯做法。汇总里「按仓库说明放进项目」的说法也不准确：README 给的是下面的安装命令。</li><li>许可证为 <strong>MIT</strong>（仓库根目录 LICENSE，版权行 sugarforever）。这不是本周新建的 Skill：GitHub 提交记录显示它在 2026-11-25 加入仓库（#32），12/4 又有改动；本周只是首次被推荐到本栏目。</li><li><strong>安装 / 使用</strong>（<a href="https://github.com/sugarforever/boring-video-studio" target="_blank" rel="noopener noreferrer">README</a>，可选 Skill 的安装写法）：</li><li>`npx skills add sugarforever/boring-video-studio --skill learn-writing-taste`</li><li>装到所有项目时，README 对安装命令的说明是加 `--global`。</li><li>装好后由你调用它，例如在改完一篇文章或一段旁白后，让它回顾这次的修改并提出偏好规则；逐条看它列出的候选、冲突和无法判断的项，批准后它才写入偏好文件。</li><li><strong>出处</strong>：<a href="https://github.com/sugarforever/boring-video-studio/tree/main/skills/boring-video/learn-writing-taste" target="_blank" rel="noopener noreferrer">learn-writing-taste 目录</a> · <a href="https://github.com/sugarforever/boring-video-studio/blob/main/skills/boring-video/learn-writing-taste/SKILL.md" target="_blank" rel="noopener noreferrer">SKILL.md</a> · <a href="https://github.com/sugarforever/boring-video-studio" target="_blank" rel="noopener noreferrer">sugarforever/boring-video-studio</a> · <a href="https://x.com/verysmallwoods/status/2133516921219711296" target="_blank" rel="noopener noreferrer">来源帖（verysmallwoods）</a> · <a href="https://x.com/dotey/status/2133377437467554103" target="_blank" rel="noopener noreferrer">宝玉的讨论原帖</a> · <a href="https://x.com/dotey/status/2133595549634859275" target="_blank" rel="noopener noreferrer">宝玉回复</a></li><li><strong>场景备注</strong>：核验时仓库约 212 星（GitHub API，12/21），这是人气数字，不代表质量。偏好文件会随项目保存，里面只应保留说明规则所需的最短修改片段。未安装实测。</li></ul>
+</section>
+<section class="sec-other"><h2>本期核对后未单列：Sip（MCP / CLI）</h2>
+<p>12/20 汇总主条目第 7 条：向阳乔木说 Sip 当天「强化了 MCP 和 CLI，不打开软件也可以做任意资料查询总结」。本期核对结果：Sip 已公开发布并开源，仓库 <a href="https://github.com/joeseesun/sip" target="_blank" rel="noopener noreferrer">joeseesun/sip</a>（AGPL-3.0-only，macOS 14+ 可用 `brew install --cask joeseesun/tap/sip` 安装）；<a href="https://github.com/joeseesun/sip/releases/tag/v0.4.5" target="_blank" rel="noopener noreferrer">v0.4.5 更新说明</a>写明新增独立的 `sip` 命令行工具，并把内嵌 MCP Server 升级到「40+」个工具。但 Sip 是桌面阅读应用，不是 Skill；README 只写了内嵌本机 MCP Server 监听 `127.0.0.1:41937/mcp`，没有写 MCP 或 CLI 的接入步骤，仓库里也没有面向用户的 CLI 说明文档。因此本期不把它列为推荐条目，也不写 CLI 用法。</p>
+<hr>
+<p><strong>本期共 2 个主推条目</strong>（1 条提示词 / 规则模板，1 个可选 Skill）。下一期继续从每晚汇总里攒；缺记录的夜晚标「记录缺失」，不写成「无推荐」。</p>
+</section></article>
+</main>
+<footer class="site-footer"><div class="wrap">Tesla &amp; SpaceX 周报 · 每周更新</div></footer>
+</body>
+</html>
